@@ -1,0 +1,44 @@
+# Configuration par défaut - InvestCal
+# Simulateur de portefeuille Trade Republic (PEA + CTO)
+
+name: "Portefeuille Trade Republic"
+start_date: "2026-01-30"
+inflation_rate: 0.02  # 2% d'inflation annuelle
+
+# Phases de DCA (Dollar Cost Averaging)
+# Exemple: 500€/mois pendant 13 mois, puis 800€/mois pendant 27 mois
+dca_phases:
+  - monthly_amount: 500
+    duration_months: 13
+  - monthly_amount: 800
+    duration_months: 27
+
+# Lignes d'investissement
+# Les allocations doivent totaliser 100%
+lines:
+  - name: "ETF MSCI World"
+    isin: "IE00B4L5Y983"  # iShares Core MSCI World
+    account_type: "pea"
+    asset_type: "etf"
+    allocation_percent: 70
+    fixed_annual_return: 0.08  # 8% de rendement annuel
+    use_real_data: false
+
+  - name: "ETF Emerging Markets"
+    isin: "IE00B4L5YC18"  # iShares Core MSCI EM
+    account_type: "pea"
+    asset_type: "etf"
+    allocation_percent: 20
+    fixed_annual_return: 0.07  # 7% de rendement annuel
+    use_real_data: false
+
+  - name: "ETF Obligations"
+    isin: "LU1437018838"  # iShares Core Global Aggregate Bond
+    account_type: "cto"  # Obligations en CTO car pas éligibles PEA
+    asset_type: "bond"
+    allocation_percent: 10
+    fixed_annual_return: 0.03  # 3% de rendement annuel
+    use_real_data: false
+
+# Objectif FIRE (optionnel)
+fire_target: 2000  # Revenu mensuel cible en euros

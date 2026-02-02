@@ -1,0 +1,260 @@
+/* Theme sombre moderne pour InvestCal */
+
+/* Couleurs de base */
+QWidget {
+    background-color: #1a1a2e;
+    color: #eaeaea;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+QMainWindow {
+    background-color: #1a1a2e;
+}
+
+/* Sidebar */
+#sidebar {
+    background-color: #16213e;
+    border-right: 1px solid #0f3460;
+}
+
+#sidebarTitle {
+    font-size: 24px;
+    font-weight: bold;
+    color: #e94560;
+    padding: 10px;
+}
+
+#versionLabel {
+    color: #666;
+    font-size: 11px;
+}
+
+/* Boutons de navigation */
+#navButton {
+    background-color: transparent;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    text-align: left;
+    font-size: 14px;
+    color: #b8b8b8;
+}
+
+#navButton:hover {
+    background-color: #0f3460;
+    color: #ffffff;
+}
+
+#navButton:checked {
+    background-color: #e94560;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* Cartes KPI */
+#summaryCard {
+    background-color: #16213e;
+    border-radius: 12px;
+    padding: 15px;
+    border: 1px solid #0f3460;
+}
+
+#summaryCard:hover {
+    border: 1px solid #e94560;
+}
+
+#cardTitle {
+    font-size: 12px;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#cardValue {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+#cardSubtitle {
+    font-size: 12px;
+    color: #888;
+}
+
+.positive {
+    color: #00d26a;
+}
+
+.negative {
+    color: #ff4757;
+}
+
+/* Boutons principaux */
+QPushButton {
+    background-color: #0f3460;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+QPushButton:hover {
+    background-color: #1a4980;
+}
+
+QPushButton:pressed {
+    background-color: #0a2540;
+}
+
+#primaryButton {
+    background-color: #e94560;
+}
+
+#primaryButton:hover {
+    background-color: #ff6b81;
+}
+
+#primaryButton:pressed {
+    background-color: #c73e54;
+}
+
+/* Tables */
+QTableWidget {
+    background-color: #16213e;
+    border: 1px solid #0f3460;
+    border-radius: 8px;
+    gridline-color: #0f3460;
+}
+
+QTableWidget::item {
+    padding: 8px;
+    border-bottom: 1px solid #0f3460;
+}
+
+QTableWidget::item:selected {
+    background-color: #0f3460;
+}
+
+QHeaderView::section {
+    background-color: #1a1a2e;
+    color: #888;
+    padding: 10px;
+    border: none;
+    border-bottom: 2px solid #0f3460;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 11px;
+}
+
+/* Inputs */
+QLineEdit, QSpinBox, QDoubleSpinBox, QDateEdit {
+    background-color: #0f3460;
+    border: 1px solid #1a4980;
+    border-radius: 6px;
+    padding: 8px 12px;
+    color: #ffffff;
+    font-size: 13px;
+}
+
+QLineEdit:focus, QSpinBox:focus, QDoubleSpinBox:focus, QDateEdit:focus {
+    border: 1px solid #e94560;
+}
+
+QComboBox {
+    background-color: #0f3460;
+    border: 1px solid #1a4980;
+    border-radius: 6px;
+    padding: 8px 12px;
+    color: #ffffff;
+    font-size: 13px;
+}
+
+QComboBox:hover {
+    border: 1px solid #e94560;
+}
+
+QComboBox::drop-down {
+    border: none;
+    padding-right: 10px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #16213e;
+    border: 1px solid #0f3460;
+    selection-background-color: #e94560;
+}
+
+/* Labels */
+QLabel {
+    color: #eaeaea;
+}
+
+#sectionTitle {
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffffff;
+    padding: 10px 0;
+    border-bottom: 2px solid #e94560;
+    margin-bottom: 10px;
+}
+
+/* Scrollbars */
+QScrollBar:vertical {
+    background-color: #1a1a2e;
+    width: 10px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #0f3460;
+    border-radius: 5px;
+    min-height: 30px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #1a4980;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+/* Frames */
+QFrame#chartFrame {
+    background-color: #16213e;
+    border-radius: 12px;
+    border: 1px solid #0f3460;
+}
+
+/* Messages */
+QMessageBox {
+    background-color: #1a1a2e;
+}
+
+QMessageBox QLabel {
+    color: #eaeaea;
+}
+
+/* Group boxes */
+QGroupBox {
+    background-color: #16213e;
+    border: 1px solid #0f3460;
+    border-radius: 8px;
+    margin-top: 15px;
+    padding-top: 15px;
+    font-weight: bold;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 15px;
+    padding: 0 5px;
+    color: #e94560;
+}
+
+/* File dialog */
+QFileDialog {
+    background-color: #1a1a2e;
+}

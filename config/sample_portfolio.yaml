@@ -1,0 +1,39 @@
+# Exemple de portefeuille agressif - InvestCal
+# Portefeuille 100% actions pour maximiser la croissance
+
+name: "Portefeuille Croissance Agressive"
+start_date: "2026-01-30"
+inflation_rate: 0.02
+
+# DCA agressif
+dca_phases:
+  - monthly_amount: 1000
+    duration_months: 60  # 5 ans
+
+# 100% actions avec focus sur les ETF à forte croissance
+lines:
+  - name: "ETF S&P 500"
+    isin: "IE00B5BMR087"  # iShares Core S&P 500
+    account_type: "pea"
+    asset_type: "etf"
+    allocation_percent: 50
+    fixed_annual_return: 0.10  # 10% historique S&P 500
+    use_real_data: false
+
+  - name: "ETF Nasdaq 100"
+    isin: "LU1681038243"  # Amundi Nasdaq-100
+    account_type: "pea"
+    asset_type: "etf"
+    allocation_percent: 30
+    fixed_annual_return: 0.12  # Tech growth
+    use_real_data: false
+
+  - name: "ETF Small Cap Europe"
+    isin: "LU1598689153"  # Amundi MSCI Europe Small Cap
+    account_type: "pea"
+    asset_type: "etf"
+    allocation_percent: 20
+    fixed_annual_return: 0.09
+    use_real_data: false
+
+fire_target: 3000
